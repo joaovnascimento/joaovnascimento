@@ -19,8 +19,8 @@ Gosto de criar sites e aplicativos e de aplicar inteligência artificial em prob
 <table>
   <tr>
     <td width="55%">
-      <a href="https://github.com/joaonascimento1b1a2024-commits/tcc-etec-assistente-ia">
-        <img src="https://raw.githubusercontent.com/joaonascimento1b1a2024-commits/tcc-etec-assistente-ia/main/docs/imagens/readme-landing.png" alt="Página inicial do Sylvinho">
+      <a href="https://github.com/joaovnascimento/tcc-etec-assistente-ia">
+        <img src="https://raw.githubusercontent.com/joaovnascimento/tcc-etec-assistente-ia/main/docs/imagens/readme-landing.png" alt="Página inicial do Sylvinho">
       </a>
     </td>
     <td>
@@ -34,7 +34,7 @@ Gosto de criar sites e aplicativos e de aplicar inteligência artificial em prob
       </p>
       <p>
         <a href="https://sylvinho.web.app"><b>🌐 Ver o site</b></a> ·
-        <a href="https://github.com/joaonascimento1b1a2024-commits/tcc-etec-assistente-ia"><b>📂 Ver o código</b></a>
+        <a href="https://github.com/joaovnascimento/tcc-etec-assistente-ia"><b>📂 Ver o código</b></a>
       </p>
     </td>
   </tr>
