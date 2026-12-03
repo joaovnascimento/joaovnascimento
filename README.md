@@ -2,9 +2,10 @@
 
 # Olá, eu sou o João Victor 👋
 
-**Estudante de Técnico em Informática para Internet na ETEC Sylvio de Mattos Carvalho (Matão/SP)**
+**Desenvolvedor web e mobile · Técnico em Informática para Internet (ETEC Matão/SP)**
 
-Gosto de criar sites e aplicativos e de aplicar inteligência artificial em problemas reais.
+Crio sites e aplicativos com JavaScript, TypeScript, Node.js e Firebase, e integro inteligência artificial aos projetos.<br>
+Estudo desenvolvimento web, mobile e IA.
 
 <br>
 
